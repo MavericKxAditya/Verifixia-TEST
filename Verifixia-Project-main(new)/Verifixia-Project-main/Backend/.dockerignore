@@ -1,0 +1,44 @@
+# ── Python ────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# ── Git ───────────────────────────
+.git
+.gitattributes
+.gitignore
+
+# ── IDE / OS ──────────────────────
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── Test files ────────────────────
+test_*.py
+*_test.py
+accuracy_test_results.json
+test_results.txt
+
+# ── Local data ────────────────────
+uploads/
+detection_logs.db
+detection_logs.jsonl
+*.jsonl
+
+# ── Docs ──────────────────────────
+README.md
+*.md
+
+# ── Env files (secrets baked via Cloud Run env vars) ──
+.env
+.env.*
+firebase-key.json
+serviceAccountKey*.json
